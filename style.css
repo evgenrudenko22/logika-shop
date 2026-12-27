@@ -1,0 +1,330 @@
+/* Підключення шрифта (не видаляти) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    margin: 0px;
+    font-family: "Inter", sans-serif;
+
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 110px;
+    gap: 53px;
+    
+    height: 100px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 30px 0px;
+    gap: 40px;
+    
+    list-style: none;
+}
+
+.menu-elements {
+
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 17px;
+    text-transform: uppercase;
+    
+    color: #000000;
+    
+    text-decoration: none;
+    
+    transition: .3s;
+}
+
+.menu-elements:hover {
+    color: #aaaaff;
+    padding: 8px;
+    border-bottom: 1px solid #5555dd;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.hero-section {
+    background: #D3E9FF top center / 100% no-repeat url(https://api.logikaschool.com.ua/media/library/44b094a8_phone_background.png);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+    gap: 20px;
+    
+    max-width: 1200px;
+    min-height: 550px;
+    
+    border-radius: 32px;
+}
+
+.cta-title {
+
+    width: 500px;
+    max-width: 500px;
+    height: 140px;
+    
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 70px;
+    
+    color: #000000;
+}
+
+.cta-button {
+
+    box-sizing: border-box;
+    
+    /* Auto layout */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 85px;
+    
+    width: 305px;
+    height: 50px;
+    
+    background: #D3E9FF;
+    border: 1px solid #000000;
+    border-radius: 200px;
+    transition: .3s;
+}
+
+.cta-button:hover {
+    background-color: #5555dd;
+}
+
+.products-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 0px;
+    gap: 40px;
+}
+
+.products-title {
+    
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 42px;
+    line-height: 52px;
+    text-align: center;
+    
+    color: #000000;
+}
+
+.products-cards {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 20px;
+}
+
+.card {
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+    
+    border: 1px solid #000000;
+    border-radius: 32px;
+}
+
+.card:hover {
+    box-shadow: 2px 2px 12px rgba(124, 124, 124, 60);
+}
+
+.title-card {
+    
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 28px;
+    
+    color: #000000;
+}
+
+.price-card {
+
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 22px;
+    
+    color: #645FD3;
+
+}
+
+.contact-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 43px 0px;
+    gap: 28px;
+    
+    background: #D3E9FF;
+    border-radius: 16px;
+
+}
+
+.contact-text {
+    width: 350px;
+    max-width: 350px;
+    height: 105px;
+    
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 42px;
+    line-height: 52px;
+    text-align: center;
+    
+    color: #000000;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+}
+
+.input-phone {
+
+    box-sizing: border-box;
+    
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 16px 23px;
+    gap: 10px;
+    
+    background: #D3E9FF;
+    border: 1px solid #000000;
+    border-radius: 54px 0px 0px 54px;
+}
+
+.submit-button {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 33px;
+    
+    width: 130px;
+    height: 50px;
+    
+    background: #000000;
+    border-radius: 0px 200px 200px 0px;
+
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 17px;
+    text-align: center;
+    
+    color: #FFFFFF;
+    
+    transition: .3s;
+}
+
+.submit-button:hover {
+    background-color: #5555dd;
+    box-shadow: 2px 2px 8px #5555dd;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    align-content: space-between;
+    padding: 40px 120px;
+    gap: 167px 40px;
+    
+    min-height: 200px;
+    
+    background: #F8F9FA;
+}
+
+.footer-menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: flex-start;
+    align-content: flex-start;
+    padding: 0px;
+    gap: 40px;
+}
+
+.vert-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 15px;
+    
+    border-radius: 0px;
+}
+
+.footer-elements-first {
+    
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 28px;
+    
+    color: #000000;
+}
+
+.footer-elements {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 22px;
+    
+    color: #000000;
+    
+    
+    transition: .3s;
+}
+
+.footer-elements:hover {
+    text-decoration: none;
+    color: #aaaaff;
+    padding: 2px;
+    border-bottom: 1px solid #5555dd;
+}
